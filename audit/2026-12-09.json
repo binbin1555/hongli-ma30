@@ -1,0 +1,200 @@
+{
+  "today": "2026-12-09",
+  "ranAt": "2026-12-09 21:00:42",
+  "checks": [
+    {
+      "id": 1,
+      "name": "这一天确实是交易日",
+      "ok": true,
+      "detail": "2026-12-09 在交易所日历里",
+      "fatal": true
+    },
+    {
+      "id": 2,
+      "name": "当天的中证红利收盘价已经拿到",
+      "ok": true,
+      "detail": "最新数据日期 2026-12-09",
+      "fatal": true
+    },
+    {
+      "id": 3,
+      "name": "行情日期没有乱序，也没有混进非交易日",
+      "ok": true,
+      "detail": "102 行，逐日核对交易所日历一致",
+      "fatal": true
+    },
+    {
+      "id": 4,
+      "name": "没有混进重复抄来的假数据",
+      "ok": true,
+      "detail": "剔除 1 行（非交易日 0／幽灵 0／周末 1／元旦 0／重复 0）",
+      "fatal": true
+    },
+    {
+      "id": 5,
+      "name": "涨跌幅和收盘价能对得上",
+      "ok": true,
+      "detail": "逐行一致",
+      "fatal": true
+    },
+    {
+      "id": 6,
+      "name": "没有异常的单日暴涨暴跌（超过 ±11% 视为数据出错）",
+      "ok": true,
+      "detail": "通过",
+      "fatal": true
+    },
+    {
+      "id": 7,
+      "name": "算均线要的 30 天行情是齐的",
+      "ok": true,
+      "detail": "102 / 30",
+      "fatal": true
+    },
+    {
+      "id": 8,
+      "name": "ETF 报价和指数是同一天的",
+      "ok": true,
+      "detail": "ETF 2026-12-09 vs 指数 2026-12-09",
+      "fatal": false
+    },
+    {
+      "id": 9,
+      "name": "当前仓位和交易记录对得上",
+      "ok": true,
+      "detail": "0 → 0，与账本最后一笔（无记录，应为 0 档）吻合",
+      "fatal": true
+    },
+    {
+      "id": 10,
+      "name": "交易记录前后连得上",
+      "ok": true,
+      "detail": "0 笔全部自洽",
+      "fatal": true
+    },
+    {
+      "id": 11,
+      "name": "闸门要用的数据是新的",
+      "ok": true,
+      "detail": "价格指数 2026-12-09、10 年国债 2026-12-09（1.54%）　股息率 4.28%，利差 2.75%",
+      "fatal": false
+    }
+  ],
+  "timing": {
+    "读日历": 776,
+    "基金净值": 1541,
+    "国债收益率": 1693,
+    "中证指数": 2026,
+    "价格指数": 2122,
+    "读行情": 381,
+    "ETF报价": 1713,
+    "数据就绪": 6076
+  },
+  "cleaning": {
+    "rawCount": 103,
+    "removed": {
+      "dup": [],
+      "weekend": [
+        "2026-07-12"
+      ],
+      "newyear": [],
+      "ghost": [],
+      "offCalendar": [],
+      "startFake": []
+    }
+  },
+  "rawTail": [
+    {
+      "d": "2026-12-03",
+      "c": 11909.14,
+      "pct": -0.15
+    },
+    {
+      "d": "2026-12-04",
+      "c": 11854.84,
+      "pct": -0.46
+    },
+    {
+      "d": "2026-12-07",
+      "c": 12001.73,
+      "pct": 1.24
+    },
+    {
+      "d": "2026-12-08",
+      "c": 12070.82,
+      "pct": 0.58
+    },
+    {
+      "d": "2026-12-09",
+      "c": 12019.94,
+      "pct": -0.42
+    }
+  ],
+  "etf": {
+    "c": 1.366,
+    "d": "2026-12-09",
+    "source": "腾讯",
+    "tried": []
+  },
+  "ma30": 12037.465,
+  "signal": null,
+  "tierBefore": 0,
+  "tierAfter": 0,
+  "pending": null,
+  "executed": null,
+  "gate": {
+    "asof": "2026-12-09",
+    "close": 12019.94,
+    "active": true,
+    "dataOk": true,
+    "problem": null,
+    "armed": false,
+    "memArmed": false,
+    "below": false,
+    "blocking": false,
+    "ma250": 11887.68,
+    "dy": 0.042821,
+    "y10": 0.015368,
+    "spread": 0.027453,
+    "pDate": "2026-12-09",
+    "yDate": "2026-12-09",
+    "staleP": 0,
+    "staleY": 0,
+    "blocked": null
+  },
+  "chase": {
+    "asof": "2026-12-09",
+    "close": 12019.94,
+    "ma250": 11887.68,
+    "line": 12244.31,
+    "dev": 0.011126,
+    "ok": true,
+    "problem": null,
+    "above": false,
+    "active": true,
+    "blocking": false,
+    "blocked": null
+  },
+  "brake": {
+    "asof": "2026-12-09",
+    "close": 12019.94,
+    "ma250": 11887.68,
+    "vol": 0.103482,
+    "ok": true,
+    "problem": null,
+    "below": false,
+    "hot": false,
+    "active": true,
+    "blocking": false,
+    "blocked": null
+  },
+  "log": [
+    "闲钱基准 008204 今天的净值还没发布，本次不计息，下一轮补上"
+  ],
+  "source": {
+    "index": "csi",
+    "csiLast": "2026-12-09"
+  },
+  "backup": null,
+  "recovered": []
+}
