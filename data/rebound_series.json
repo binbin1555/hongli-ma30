@@ -9,8 +9,13 @@
     "source": "腾讯",
     "tried": [],
     "since": "2026-12-18",
-    "delivered": "2026-12-18",
-    "push": null,
+    "delivered": "2026-12-21",
+    "push": {
+      "ok": true,
+      "at": "2026-12-21 21:05:25",
+      "title": "创业板50 · 12 月 21 日收盘 1.023（+1.1%）· 不用操作",
+      "reason": null
+    },
     "problem": null
   },
   "rows": [
