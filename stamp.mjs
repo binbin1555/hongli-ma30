@@ -57,24 +57,13 @@ if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith
   writeFileSync(p, html.replace(/const CORE_VERSION = '[^']*';/, `const CORE_VERSION = '${hash}';`));
   console.log('CORE_VERSION =', hash, ' → index.html');
 
-  const rb = readFileSync(join(HERE, 'shared', 'rebound.js'), 'utf8');
-  const rbHash = coreHash(rb);
-  const rp = join(HERE, 'rebound.html');
-  const rhtml = readFileSync(rp, 'utf8');
-  if (!/const REBOUND_VERSION = '[^']*';/.test(rhtml)) {
-    console.error('rebound.html 里找不到 REBOUND_VERSION，结构变了？');
-    process.exit(1);
-  }
-  writeFileSync(rp, rhtml.replace(/const REBOUND_VERSION = '[^']*';/, `const REBOUND_VERSION = '${rbHash}';`));
-  console.log('REBOUND_VERSION =', rbHash, ' → rebound.html');
-
   const wp = join(HERE, 'worker', 'src', 'index.js');
   const worker = readFileSync(wp, 'utf8');
   if (!BUILD_RE.test(worker)) {
     console.error('worker/src/index.js 里找不到 BUILD，结构变了？');
     process.exit(1);
   }
-  const bh = buildHash(worker, core, rb);
+  const bh = buildHash(worker, core);
   writeFileSync(wp, worker.replace(BUILD_RE, `const BUILD = '${bh}';`));
   console.log('BUILD        =', bh, ' → worker/src/index.js（/health 会返回它）');
 }
