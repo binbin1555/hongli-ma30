@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "launchDate": "2026-09-10",
-  "asof": "2026-12-23",
-  "lastRun": "2026-12-23 21:00:47",
+  "asof": "2026-12-24",
+  "lastRun": "2026-12-24 21:00:46",
   "tier": 0,
   "pending": null,
   "index": {
     "code": "H00922",
-    "close": 12221.27,
-    "ma30": 12046.26,
-    "ratio": 1.0145,
-    "changePct": 0.52,
-    "buyTrigger": 11684.87,
-    "sellTrigger": 12287.18,
-    "pctToBuy": -4.39,
-    "pctToSell": 0.54
+    "close": 12152.73,
+    "ma30": 12052.18,
+    "ratio": 1.0083,
+    "changePct": -0.56,
+    "buyTrigger": 11690.61,
+    "sellTrigger": 12293.22,
+    "pctToBuy": -3.8,
+    "pctToSell": 1.16
   },
   "bond": {
     "code": "008204",
@@ -23,19 +23,20 @@
   },
   "etf": {
     "code": "515180",
-    "close": 1.389,
-    "asof": "2026-12-23",
+    "close": 1.381,
+    "asof": "2026-12-24",
     "stale": false
   },
   "checks": {
     "passed": 11,
     "total": 11,
     "failed": [],
-    "ranAt": "2026-12-23 21:00:47"
+    "ranAt": "2026-12-24 21:00:46"
   },
   "consecutiveTradingDays": 0,
   "lastExecuted": null,
-  "push": {
+  "push": null,
+  "prevPush": {
     "ok": true,
     "at": "2026-12-23 21:00:57",
     "elapsedMs": 16427,
@@ -52,26 +53,9 @@
       "推送": 1180
     }
   },
-  "prevPush": {
-    "ok": true,
-    "at": "2026-12-22 21:00:55",
-    "elapsedMs": 14673,
-    "steps": {
-      "读日历": 799,
-      "基金净值": 1170,
-      "国债收益率": 1538,
-      "价格指数": 1824,
-      "中证指数": 1879,
-      "读行情": 263,
-      "ETF报价": 1308,
-      "风格总开关": 2371,
-      "提交": 5770,
-      "推送": 1162
-    }
-  },
   "gate": {
-    "asof": "2026-12-23",
-    "close": 12221.27,
+    "asof": "2026-12-24",
+    "close": 12152.73,
     "active": true,
     "dataOk": true,
     "problem": null,
@@ -79,22 +63,22 @@
     "memArmed": false,
     "below": false,
     "blocking": false,
-    "ma250": 11910.73,
-    "dy": 0.042764,
-    "y10": 0.015211,
-    "spread": 0.027553,
-    "pDate": "2026-12-23",
-    "yDate": "2026-12-23",
+    "ma250": 11913.93,
+    "dy": 0.042746,
+    "y10": 0.015367,
+    "spread": 0.027379,
+    "pDate": "2026-12-24",
+    "yDate": "2026-12-24",
     "staleP": 0,
     "staleY": 0,
     "blocked": null
   },
   "chase": {
-    "asof": "2026-12-23",
-    "close": 12221.27,
-    "ma250": 11910.73,
-    "line": 12268.06,
-    "dev": 0.026072,
+    "asof": "2026-12-24",
+    "close": 12152.73,
+    "ma250": 11913.93,
+    "line": 12271.34,
+    "dev": 0.020044,
     "ok": true,
     "problem": null,
     "above": false,
@@ -103,10 +87,10 @@
     "blocked": null
   },
   "brake": {
-    "asof": "2026-12-23",
-    "close": 12221.27,
-    "ma250": 11910.73,
-    "vol": 0.101903,
+    "asof": "2026-12-24",
+    "close": 12152.73,
+    "ma250": 11913.93,
+    "vol": 0.099518,
     "ok": true,
     "problem": null,
     "below": false,
@@ -117,6 +101,6 @@
   },
   "source": {
     "index": "csi",
-    "csiLast": "2026-12-23"
+    "csiLast": "2026-12-24"
   }
 }
